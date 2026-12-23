@@ -7,6 +7,9 @@ Assumptions used in the code:
 - Adiabatic tip condition (convective-tip fin)
 - All inputs are in SI units
 
+[Uploading kanatcik_analizi.m…]()
+
+
 ## Usage
 Change the parameters at the top of the `.m` file (`k`, `h`, `L`, `T_b`, `T_inf`) and run the script.
 
