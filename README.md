@@ -11,6 +11,13 @@ Assumptions used in the code:
 Change the parameters at the top of the `.m` file (`k`, `h`, `L`, `T_b`, `T_inf`) and run the script.
 
 ## Output
-Example temperature profile for an aluminum fin (K=177 W/m*K h=50W/m^2K L=0.020m W=0.038m t=0.004m Tb= 85C Tinf=36C n=36):
+Example temperature profile for an aluminum fin (K=177 W/m*K 
+h=50W/m^2K 
+L=0.020m 
+W=0.038m 
+t=0.004m 
+Tb= 85C 
+Tinf=36C 
+n=36):
 
 <img width="3000" height="1354" alt="grafics" src="https://github.com/user-attachments/assets/b3e13b00-a354-4c09-946e-f1808b758f77" />
