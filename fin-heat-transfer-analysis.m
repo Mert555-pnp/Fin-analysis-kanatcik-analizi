@@ -4,7 +4,6 @@ clear;
 close all;
 
 %% KANATCIKLI ISI TRANSFERI ANALIZI
-
 k = input('Isil iletkenlik k (W/mK): ');
 h = input('Tasanim katsayisi h (W/m2K): ');
 L = input('Kanatcik uzunlugu L (mm): ') / 1000;
@@ -35,11 +34,9 @@ m = sqrt((h * P) / (k * Ac));
 
 eta = tanh(m * Lc) / (m * Lc);
 
-
 Q_single = eta * h * Af * (Tb - Tinf);
 
 Q_total = N * Q_single;
-
 
 epsilon = Q_single / (h * Ac * (Tb - Tinf));
 
