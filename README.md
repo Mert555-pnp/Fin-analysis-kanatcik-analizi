@@ -21,3 +21,4 @@ Tinf=36C
 n=36):
 
 <img width="3000" height="1354" alt="grafics" src="https://github.com/user-attachments/assets/b3e13b00-a354-4c09-946e-f1808b758f77" />
+<img width="1239" height="1600" alt="calculate" src="https://github.com/user-attachments/assets/f9bd8763-7ba2-4e9e-becc-d0e83537da28" />
